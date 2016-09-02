@@ -1,5 +1,3 @@
-# Data Model
-
 Firebase is the Single Source of Truth. Both the front-end and the game engine use it to fetch data to display or work with, and update it with their results.
 
 ## Front-End
