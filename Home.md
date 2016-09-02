@@ -1,3 +1,3 @@
-Welcome to the secret-santa-app wiki!
+Table of Contents:
 
 [Data Model](Data-Model)
