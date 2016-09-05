@@ -1,4 +1,4 @@
 ## Table of Contents
 
-[Data Model](Data-Model)
-[Workflows](Workflows)
+1. [Data Model](Data-Model)
+2. [Workflows](Workflows)
