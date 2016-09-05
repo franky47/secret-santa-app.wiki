@@ -1,7 +1,4 @@
-
-### Scenarios & Workflows
-
-#### Sign In with Facebook
+## Sign In with Facebook
 1. App loads. `getRedirectResult => null`
 2. User clicks `Sign In with Facebook` button.
 3. Firebase API call `auth.signInWithRedirect(FacebookAuthProvider)`
@@ -17,7 +14,7 @@ It has to be noted that `Firebase.auth.getRedirectResult` is called only at the 
 
 The main source of auth truth coming from Firebase is accessed through the `authChanged` callback.
 
-#### Register with email/password + extra info (name, profile picture)
+## Register with email/password + extra info (name, profile picture)
 1. User clicks `Register` button after filling valid form.
 2. Firebase API call `auth.createUserWithEmailAndPassword`
 3. API call returns with user id and empty info.
@@ -33,11 +30,11 @@ The `authChanged` callback fires a bit later in the process.
 
 If we chain the return of `auth.createUserWithEmailAndPassword` to profile update (name, profile picture), then the `authChanged` callback will contain the right information. The issue with this approach is that it takes a different path than when updating user information from the Profile view (see below).
 
-#### Sign in with email/password
+## Sign in with email/password
 
-#### Sign Out
+## Sign Out
 
-#### Update user profile
+## Update user profile
 1. User requests the `/profile` view.
 2. View binds its data to the state, read-only, to display the initial state.
 3. User performs some edits and clicks `Update Profile`
